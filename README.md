@@ -38,10 +38,10 @@ Evaluate purchasing costs, price variance, delivery reliability and inspected qu
 - Mechanical is the largest category (31.43% of spend). A 1%, 2% or 3% price reduction on all Mechanical spend implies $80,398.61, $160,797.22 or $241,195.83, respectively. This is not limited to flagged suppliers and is not realized savings.
 
 ## Reproduce in Excel
-Open `Dahyun_Kim_Procurement_Analytics.xlsx` using Microsoft Excel for Windows. Review `Read_Me` and `Assumptions`, then open `Dashboard_Interactive`. Select a category or multiple categories using the slicer; clear the filter to see total results. For changes to existing rows: refresh `Clean_ERP_PQ`, recalculate (`Ctrl+Alt+F9`), then refresh the PivotTables. Check `Data_Quality`, `Clean_PO`, and `KPI_Summary`.
+Open ` Procurement_Analytics.xlsx` using Microsoft Excel for Windows. Review `Read_Me` and `Assumptions`, then open `Dashboard_Interactive`. Select a category or multiple categories using the slicer; clear the filter to see total results. For changes to existing rows: refresh `Clean_ERP_PQ`, recalculate (`Ctrl+Alt+F9`), then refresh the PivotTables. Check `Data_Quality`, `Clean_PO`, and `KPI_Summary`.
 
 ## Deliverables
-- `Dahyun_Kim_Procurement_Analytics.xlsx`: original final interactive workbook, preserved unchanged.
+- ` Procurement_Analytics.xlsx`: original final interactive workbook, preserved unchanged.
 - `01_Executive_Summary.pdf`: management summary.
 - `02_Portfolio_Brief.pdf`: one-page visual portfolio.
 - `03_Technical_Case_Study.pdf`: methodology, metrics, actions and verification.
