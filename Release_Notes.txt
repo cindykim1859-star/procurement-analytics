@@ -1,0 +1,13 @@
+FINAL WORKBOOK / RELEASE CHECKS
+The workbook is a byte-identical copy of the supplied final Excel file. No spreadsheet internals were rewritten, so the original Power Query, PivotTables, charts and slicer remain intact.
+
+Verified: 5,025 raw rows, 10 invalid quantity rows, 15 duplicate exclusions, 80 normalized identifiers, 5,000 valid rows. No row-level mismatches in independently reproduced cleaned data or calculation fields; no stored error cells. 6 pivot table definitions, 4 pivot charts, 1 slicer, 1 query connection.
+
+Before public sharing, recommended display-only fixes in Microsoft Excel:
+1. Material_Master G7 and G10 still use Korean won formatting. Select both (Ctrl), Ctrl+1 > Custom > $#,##0.00. Their underlying values are USD.
+2. Rename the monthly spend chart to include '(Dec partial through Dec 9)' or place a note beneath it. Do not interpret December as a full month.
+3. The category chart combines actual spend and PPV on one scale. PPV is visually compressed; use a separate chart or a secondary axis if desired. The portfolio brief separates the measures.
+4. Start on Dashboard_Interactive, clear slicers, save. Verify all six KPI values and the 2% scenario.
+5. Review Read_Me / document properties before public upload. The workbook references a public job listing for context only and makes no employer affiliation claim.
+
+The data model still uses fixed ranges; adding/removing records is not supported automatically. Live Excel refresh was not executed during this inspection. All management targets and potential savings are hypothetical. The PDF and README already label these limitations.
